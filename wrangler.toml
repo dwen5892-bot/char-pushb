@@ -1,4 +1,4 @@
-name = "char-push"
+name = "char-pushb"
 main = "src/index.js"
 compatibility_date = "2024-09-01"
 
